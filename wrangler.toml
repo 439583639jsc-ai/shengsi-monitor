@@ -1,0 +1,7 @@
+
+name = "shengsi-monitor"
+main = "src/index.js"
+compatibility_date = "2026-12-11"
+
+[triggers]
+crons = ["*/1 * * * *"]
